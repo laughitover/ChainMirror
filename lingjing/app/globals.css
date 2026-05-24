@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  background: #0A0518;
+  color: #F1F5F9;
+  font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-zh {
+  font-family: 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', serif;
+}
+
+/* 玄学渐变背景 */
+.bg-mystic {
+  background: radial-gradient(ellipse at top, #2A1F4A 0%, #0F0820 50%, #0A0518 100%);
+}
+
+.bg-mystic-purple {
+  background: linear-gradient(135deg, #1E1B4B 0%, #4C1D95 50%, #7C3AED 100%);
+}
+
+.bg-mystic-rose {
+  background: linear-gradient(135deg, #1F0815 0%, #581228 50%, #9F1239 100%);
+}
+
+.bg-mystic-blue {
+  background: linear-gradient(135deg, #0F1428 0%, #1E3A8A 50%, #3B82F6 100%);
+}
+
+/* 涟漪动效 */
+@keyframes ripple-anim {
+  0% { transform: scale(0.5); opacity: 0.7; }
+  100% { transform: scale(2); opacity: 0; }
+}
+.ripple {
+  animation: ripple-anim 3s ease-out infinite;
+}
+.ripple-2 { animation-delay: 1s; }
+.ripple-3 { animation-delay: 2s; }
+
+/* 闪光分隔 */
+.divider-gold {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #FCD34D 50%, transparent);
+}
+
+/* 命格判词字体 */
+.verdict-text {
+  font-family: 'Noto Serif SC', 'Songti SC', serif;
+  font-style: italic;
+  letter-spacing: 0.02em;
+}
+
+/* 滚动条 */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0A0518; }
+::-webkit-scrollbar-thumb { background: #3C2D5F; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #7C3AED; }
